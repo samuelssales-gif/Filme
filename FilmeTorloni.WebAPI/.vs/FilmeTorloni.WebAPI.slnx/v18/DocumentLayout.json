@@ -1,0 +1,259 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\repositories\\generorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:repositories\\generorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:models\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\repositories\\filmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:repositories\\filmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\controles\\filmescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:controles\\filmescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\dto\\filmedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:dto\\filmedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\bdcontextfilme\\filmecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:bdcontextfilme\\filmecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\interfaces\\igenerorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:interfaces\\igenerorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\controles\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:controles\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\utils\\criptografia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:utils\\criptografia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|c:\\users\\09821784330\\desktop\\repos\\filmetorloni.webapi\\controles\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FB8FB8F-7AA8-09C2-82B6-49E1EF3B5057}|FilmeTorloni.WebAPI.csproj|solutionrelative:controles\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAAAFUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T11:30:35.966Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Models\\Genero.cs",
+              "RelativeDocumentMoniker": "Models\\Genero.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Models\\Genero.cs",
+              "RelativeToolTip": "Models\\Genero.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T12:35:09.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Filme.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Models\\Filme.cs",
+              "RelativeDocumentMoniker": "Models\\Filme.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Models\\Filme.cs",
+              "RelativeToolTip": "Models\\Filme.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T12:12:59.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FilmeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Repositories\\FilmeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\FilmeRepository.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Repositories\\FilmeRepository.cs",
+              "RelativeToolTip": "Repositories\\FilmeRepository.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFIAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T12:19:20.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Criptografia.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Utils\\Criptografia.cs",
+              "RelativeDocumentMoniker": "Utils\\Criptografia.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Utils\\Criptografia.cs",
+              "RelativeToolTip": "Utils\\Criptografia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T13:01:28.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FilmeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\DTO\\FilmeDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\FilmeDTO.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\DTO\\FilmeDTO.cs",
+              "RelativeToolTip": "DTO\\FilmeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T16:07:52.648Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FilmesController.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Controles\\FilmesController.cs",
+              "RelativeDocumentMoniker": "Controles\\FilmesController.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Controles\\FilmesController.cs",
+              "RelativeToolTip": "Controles\\FilmesController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAowHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T12:09:43.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GeneroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Repositories\\GeneroRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\GeneroRepository.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Repositories\\GeneroRepository.cs",
+              "RelativeToolTip": "Repositories\\GeneroRepository.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAmwEUAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T12:00:41.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IGeneroRepository.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Interfaces\\IGeneroRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IGeneroRepository.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Interfaces\\IGeneroRepository.cs",
+              "RelativeToolTip": "Interfaces\\IGeneroRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T12:00:33.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Controles\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controles\\LoginController.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Controles\\LoginController.cs",
+              "RelativeToolTip": "Controles\\LoginController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:47:13.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "DTO\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T17:34:20.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FilmeContext.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\BdContextFilme\\FilmeContext.cs",
+              "RelativeDocumentMoniker": "BdContextFilme\\FilmeContext.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\BdContextFilme\\FilmeContext.cs",
+              "RelativeToolTip": "BdContextFilme\\FilmeContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA7wAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:46:13.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:00:59.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Controles\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controles\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\09821784330\\Desktop\\repos\\FilmeTorloni.WebAPI\\Controles\\UsuarioController.cs",
+              "RelativeToolTip": "Controles\\UsuarioController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T14:44:27.623Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
